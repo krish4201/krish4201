@@ -1,0 +1,18 @@
+<mvc:View controllerName="demo.project1.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="app">
+    <Page title="Work Order">
+
+        <content>
+
+            <Text
+                id="txtUser"
+                text="Loading User..."/>
+
+        </content>
+
+    </Page>
+    </App>
+</mvc:View>
